@@ -1,0 +1,60 @@
+/* 1. استایل کلی صفحه (Body) */
+body {
+    font-family: Tahoma, sans-serif; /* انتخاب فونت ساده برای فارسی */
+    background-color: #f4f4f9; /* رنگ پس زمینه بسیار روشن */
+    color: #333; /* رنگ اصلی متن */
+    margin: 0; /* حذف حاشیه پیش‌فرض مرورگر */
+    padding: 0;
+    text-align: center; /* تراز کردن محتوا به وسط (برای شروع کار) */
+}
+
+/* 2. استایل هدر (Header) */
+header {
+    background-color: #007bff; /* آبی برای هدر */
+    color: white;
+    padding: 20px 0;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* سایه برای عمق دادن */
+}
+
+header h1 {
+    margin: 0;
+}
+
+/* 3. استایل متن معرفی (Class .intro-text) */
+.intro-text {
+    font-size: 1.1em; /* کمی بزرگتر از اندازه پیش فرض */
+    max-width: 800px; /* محدود کردن عرض متن برای خوانایی بهتر */
+    margin: 20px auto; /* قرار دادن در مرکز و فاصله از بالا و پایین */
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px; /* گوشه‌های گرد */
+    background-color: #fff;
+}
+
+/* 4. استایل دکمه (Class .styled-button) */
+.styled-button {
+    background-color: #28a745; /* سبز برای دکمه اصلی */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer; /* تغییر نشانگر ماوس به دست */
+    transition: background-color 0.3s ease; /* افکت نرم هنگام هاور */
+    margin-top: 20px;
+}
+
+/* افکت هنگام بردن ماوس روی دکمه (Hover) */
+.styled-button:hover {
+    background-color: #1e7e34; /* سبز تیره تر */
+}
+
+/* 5. استایل فوتر (Footer) */
+footer {
+    margin-top: 40px;
+    padding: 10px 0;
+    background-color: #ddd;
+    color: #666;
+    font-size: 0.9em;
+}
